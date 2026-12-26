@@ -1,8 +1,11 @@
-<img src="./banner.png" alt="Amir Jafari — software engineer building full-stack products and AI pipelines. Amsterdam, NL." width="100%">
-
-### Hi, I'm Amir 👋
-
-Software engineer in Amsterdam, Netherlands. I build full-stack products and AI pipelines, and I run [Zal Group](https://www.zal-group.com), a small studio that ships its own apps and builds automation for clients.
+<p>
+<a href="https://www.zal-group.com"><img src="./tiles/hero.png" alt="I'm Amir. Software engineer in Amsterdam. I build full-stack products and AI pipelines." width="66.55%" align="top"></a><a href="https://www.linkedin.com/in/amir-jafari/"><img src="./tiles/monogram.png" alt="Geometric letter A. Links to my LinkedIn." width="33.44%" align="top"></a>
+<a href="https://www.crypto-insiders.nl"><img src="./tiles/crypto-insiders.png" alt="Crypto Insiders, where I work: software engineer on a multilingual crypto news platform." width="33.11%" align="top"></a><a href="https://aifitcv.com"><img src="./tiles/aifitcv.png" alt="AIFitCV: tailored CVs and cover letters, with a job fit check." width="33.76%" align="top"></a><a href="https://github.com/Amirjf/Peekaboo"><img src="./tiles/peekaboo.png" alt="Peekaboo: open-source macOS app. Your MacBook notch opens when Claude Code needs you." width="33.11%" align="top"></a>
+<a href="https://chromewebstore.google.com/detail/ind-sponsor-check/icbedhgbjbchkfhimomfkfpmjbildpeo"><img src="./tiles/ind-sponsor-check.png" alt="IND Sponsor Check: Chrome extension that spots recognised sponsors on LinkedIn and Indeed." width="50%" align="top"></a><a href="https://chromewebstore.google.com/detail/rewrite/emijlodalokdmoabbfhilacipbllflfb"><img src="./tiles/rewrite.png" alt="Rewrite: Chrome extension that fixes grammar and spelling in one click." width="50%" align="top"></a>
+<a href="https://github.com/Amirjf?tab=overview"><img src="./tiles/activity.png" alt="266 days with GitHub contributions in the year to December 2026." width="58.44%" align="top"></a><a href="https://github.com/Amirjf?tab=overview"><img src="./tiles/streak.png" alt="26 days, my longest streak. Mostly active Monday to Friday." width="41.55%" align="top"></a>
+<a href="https://pagespeed.web.dev/analysis/https-crypto-insiders-nl/2ynxrznc3uf0l8qg1c78xc?form_factor=desktop"><img src="./tiles/pagespeed.png" alt="Google PageSpeed scores for crypto-insiders.nl on desktop, December 2026: performance 100, accessibility 97, best practices 100, SEO 100." width="100%" align="top"></a>
+<a href="https://github.com/Amirjf?tab=repositories"><img src="./tiles/stack.png" alt="My stack. Languages: TypeScript, JavaScript, Python, Swift. Front end: React, Next.js, TanStack Start, Astro, Expo, Tailwind CSS. Backend and AI: FastAPI, Node.js, LangGraph, LangChain, Inngest, Playwright. Data and infra: Supabase, Postgres, Cloudflare, Hetzner, Docker, Terraform, Sentry." width="100%" align="top"></a>
+</p>
 
 [![LinkedIn](https://img.shields.io/badge/-Amir%20Jafari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amir-jafari/)
 [![Zal Group](https://img.shields.io/badge/-zal--group.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://www.zal-group.com/projects)
@@ -10,30 +13,11 @@ Software engineer in Amsterdam, Netherlands. I build full-stack products and AI 
 [![Buy Me a Coffee](https://img.shields.io/badge/-Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/amirjf)
 [![wakatime](https://wakatime.com/badge/user/b7d5329b-2a68-4b87-b0d8-dd07a58c6ddf.svg)](https://wakatime.com/@b7d5329b-2a68-4b87-b0d8-dd07a58c6ddf)
 
-## 🚀 What I'm building
-
-| Project | What it does | Built with |
-|---|---|---|
-| **[Wonu](https://wonu.app)** | A calm rental-search assistant for the Netherlands. Describe the home once; Wonu watches agency sites, reads the small print of every listing and drafts the inquiry. You press send. | Expo, React Native, TanStack Start, FastAPI, LangGraph, Inngest, Playwright, Supabase |
-| **[AIFitCV](https://aifitcv.com)** | Tailored CVs and cover letters for any job, with a fit check and an IND sponsor check. | TanStack Start, Astro, FastAPI, Supabase, Terraform |
-| **[Peekaboo](https://github.com/Amirjf/Peekaboo)** | Free, open-source Mac app: your MacBook notch springs open when a Claude Code session finishes or needs you, and takes you back to the right terminal tab. | Swift, SwiftUI, AppKit, Claude Code hooks |
-| **[IND Sponsor Check](https://chromewebstore.google.com/detail/ind-sponsor-check/icbedhgbjbchkfhimomfkfpmjbildpeo)** | Chrome extension that shows whether an employer is an IND recognised sponsor, right on LinkedIn, Indeed and company sites. | Chrome MV3, React, TypeScript, Supabase |
-| **[Rewrite](https://chromewebstore.google.com/detail/rewrite/emijlodalokdmoabbfhilacipbllflfb)** | Chrome extension that fixes grammar, spelling and punctuation with AI in one click. | Chrome MV3, React, Turborepo, OpenRouter |
-
 Try Peekaboo:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/amirjf/peekaboo/main/install.sh | bash
 ```
-
-## ⚡ Stack
-
-[![Stack](https://skillicons.dev/icons?i=ts,js,py,swift,react,nextjs,astro,tailwind,nodejs,fastapi,postgres,supabase,cloudflare,docker,terraform,sentry&perline=16)](https://skillicons.dev)
-
-- **Languages:** TypeScript, JavaScript, Python, Swift
-- **Frontend:** React, Next.js, TanStack Start, Astro, React Native / Expo, Tailwind CSS
-- **Backend & AI:** FastAPI, Node.js, LangGraph, LangChain, Inngest, n8n, Playwright
-- **Data & infra:** Supabase / Postgres, Cloudflare (Workers, R2, CDN), Hetzner, Dokploy, Docker, Terraform, Sentry
 
 ## ✍️ Latest from the Zal blog
 
